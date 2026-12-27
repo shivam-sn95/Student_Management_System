@@ -1,17 +1,4 @@
-'''
-WORKFLOW
-
-CHOICES:
-1. Add student
-2. View/Delete student
-3. Check result
-4.Exit
-
-'''
-
 student = {}   #empty dictionary
-
-
 
 while True:
     print("\n-----Student Management System-----")
@@ -31,7 +18,6 @@ while True:
 
 #View Student    
     elif choice == "2":
-        #student = input("Enter student name : ")
         if not student:
             print("No student found...")
         else:    
